@@ -1,0 +1,60 @@
+###
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+    "code": 990712,
+    "name": "Donut",
+    "price": 39.99,
+    "cost": 29.99,
+    "note": ""
+}
+
+###
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+    "code": 9876,
+    "name": "Telephone",
+    "price": 25999.00,
+    "cost": 24999.00,
+    "note": ""
+}
+
+###
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+    "code": 99887,
+    "name": "Mo",
+    "price": 29.99,
+    "cost": 25.00,
+    "note": ""
+}
+
+###
+GET http://localhost:3000/api/roles
+
+###
+GET http://localhost:3000/api/roles/2
+
+###
+POST http://localhost:3000/api/roles
+Content-Type: application/json
+
+{
+    "name": "t6"
+}
+
+###
+PUT http://localhost:3000/api/roles/6
+Content-Type:  application/json
+
+{
+    "name": "te"
+}
+
+###
+DELETE http://localhost:3000/api/roles/4
